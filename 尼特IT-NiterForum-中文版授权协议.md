@@ -1,6 +1,6 @@
 ## 尼特IT-NiterForum 中文版授权协议
 
-版权所有 (c) 2019-2020，尼特IT-NiterForum
+版权所有 (c) 2019-2022，尼特IT-NiterForum
 保留所有权利。
 
 感谢您选择使用尼特IT开源的NiterForum项目。希望我们的努力能为您提供一个高效快速、强大的站点解决方案，和强大的社区论坛解决方案。尼特IT官网网址为 https://niter.cn， 产品官方讨论区网址为 https://niter.con/forum 。
